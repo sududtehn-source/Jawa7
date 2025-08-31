@@ -1,0 +1,96 @@
+/* Genel Stil */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f0f0f;
+  color: #fff;
+  text-align: center;
+}
+
+/* Başlık */
+header {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  padding: 2rem;
+  color: white;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Ürün Listesi */
+.urun-listesi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.urun {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 220px;
+  transition: transform 0.3s;
+}
+
+.urun:hover {
+  transform: scale(1.05);
+}
+
+.urun h3 {
+  color: #6a11cb;
+}
+
+.urun button {
+  background: #ffcc00;
+  color: #000;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.urun button:hover {
+  background: #ffa500;
+}
+
+/* Oyun Alanı */
+.oyun-alani {
+  background: #1a1a1a;
+  padding: 2rem;
+  margin: 2rem auto;
+  width: 80%;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
